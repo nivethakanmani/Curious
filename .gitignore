@@ -1,0 +1,17 @@
+# System files
+.*
+!.gitignore
+
+# Java
+*.class
+*.log
+target/
+bin/
+out/
+
+# IDEs
+.vscode/
+.idea/
+
+# Node / Others
+node_modules/
